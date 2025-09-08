@@ -21,7 +21,7 @@ Use this checklist before submitting your iOS app to the App Store for the first
 - [ ] PrivacyInfo file is included.
 - [ ] AppIcon is in Assets.
 - [ ] AccentColor is selected in Assets.
-- [ ] Display Name and other fields in General (version, category, etc.) tab are set.
+- [ ] Display Name and other fields (version, category, etc.) in General tab are set.
 
 ---
 
@@ -33,11 +33,9 @@ Use this checklist before submitting your iOS app to the App Store for the first
 - [ ] Make sure that Name includes the Display Name in Xcode.
 - [ ] Optimize the Keywords field: no spaces after commas; don’t duplicate words used in the Title or Subtitle.
 - [ ] Fill in both the Main Category and Subcategory.
-- [ ] Fill out Support URL and (if available) Marketing URL.
+- [ ] Fill out Support URL (this could be just a simple online document, but it is mandatory) and (if available) Marketing URL (not mandatory).
 - [ ] Add Copyright (your personal or company name).
 - [ ] Add links to your Privacy Policy, Terms of Use, and License in the App Store description (and provide working URLs in the designated fields).
-- [ ] Add link to Support URL (this could be just a simple online document, but it is mandatory).
-- [ ] Add link to Marketign URL (this is not mandatory)
 - [ ] Fill in the Age Rating questionnaire carefully (this affects discoverability and review outcome).
 - [ ] Select Content Rights and Main License in the App Information section.
 - [ ] Choose manual or automatic release—decide if the app goes live immediately after approval or if you want to release it manually.
@@ -45,6 +43,8 @@ Use this checklist before submitting your iOS app to the App Store for the first
 - [ ] Make sure screenshots do not include words like FREE, DISCOUNT, etc.
 - [ ] Make sure screenshots have actual screenshots of the the app on them.
 - [ ] For sensitive features (e.g., delete account/logout button), attach a screenshot showing them to your notes for reviewers. (Tip: Reviewers sometimes miss these if not shown clearly.)
+- [ ] Add an accurate, non-generic Description in your app listing.
+- [ ] Include links to the Privacy, Terms and License Agreement (see sample [here](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)) in the app's Description.
 
 ---
 
@@ -88,4 +88,3 @@ Up to 3 app previews + 10 screenshots:
 
 - [ ] Test with different App Store Connect users/Apple ID accounts if your app uses sign-in or account management.
 - [ ] If using features unique to certain countries (e.g., AI, subscriptions, or specific APIs), verify compliance and availability for each.
-- [ ] Add an accurate, non-generic Description in your app listing.
